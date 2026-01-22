@@ -1,0 +1,9 @@
+package com.espe.proyecto.task.model;
+
+public class GradeManager implements ICalculable {
+    @Override
+    public double calculateAverage(double n1, double n2, double n3) {
+
+        return (n1 + n2 + n3) / 3.0;
+    }
+}
